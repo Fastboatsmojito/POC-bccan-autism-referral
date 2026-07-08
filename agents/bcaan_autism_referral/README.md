@@ -9,6 +9,7 @@ Self-contained folder (everything about this agent lives here):
 
 | Path | What |
 |---|---|
+| `HOW_IT_WORKS.md` | Plain-language write-up of what the agent does, step by step |
 | `grounding.md` | Authoritative BC/Canada sources (CA:eReC, BCAAN/CDBC, PLR, RACE/Pathways) |
 | `agent.py` | Referral Coordinator (deterministic demo pipeline + MAF/Foundry prod stub) |
 | `manifest.yaml` | Model + connected agents + bound MCP tools + policy |
