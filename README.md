@@ -4,7 +4,7 @@ A catalog of **healthcare AI agents** that Microsoft sales engineers/sellers can
 (in the Microsoft tenant, on synthetic data) and **pilot** (in customer tenants) to attack
 healthcare fragmentation and manual waste.
 
-> **We build on top of Microsoft's stack — we do not rebuild it.**
+
 > Fabric = data gravity · Foundry = agent/eval control plane · MCP = interop · Copilot/app = delivery.
 
 **Read [`PROJECT_GROUNDING.md`](./PROJECT_GROUNDING.md) first.** It is the single source of
