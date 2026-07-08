@@ -1,0 +1,19 @@
+{
+  "patient_id": "SIM_CHILD_002",
+  "patient_age": 8,
+  "bc_resident": true,
+  "health_authority": "Vancouver Coastal Health",
+  "referrer_role": "nurse_practitioner",
+  "primary_autism_query": true,
+  "fasd_concern": false,
+  "multiple_functional_domains": false,
+  "form_completed": true,
+  "consult_report_direct_interaction": true,
+  "developmental_history_included": true,
+  "community_provider_letter": false,
+  "hearing_vision_done": true,
+  "acute_mental_health_risk": false,
+  "question_type": "diagnostic_referral",
+  "reason_text": "Suspected autism spectrum disorder in school-age child.",
+  "clinical_note": "8yo, teacher reports social difficulties. Direct interaction confirms narrow interests. No community provider letter attached yet."
+}

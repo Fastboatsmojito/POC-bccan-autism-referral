@@ -1,0 +1,20 @@
+# Azure Developer CLI (azd) project — per-agent selectable deployment.
+# Binds a selected agent into an EXISTING landing zone. Does not provision the LZ.
+name: healthcareai-catalog
+metadata:
+  template: healthcareai-catalog@0.1.0
+
+# The agent to deploy is chosen via the AGENT env var (see deploy/README.md).
+infra:
+  provider: bicep
+  path: .
+  module: main
+
+hooks:
+  preprovision:
+    posix:
+      shell: sh
+      run: echo "Deploying agent '$AGENT' into existing LZ (mode=$HCAI_RUN_MODE, region=$AZURE_REGION)"
+    windows:
+      shell: pwsh
+      run: Write-Host "Deploying agent '$env:AGENT' into existing LZ (mode=$env:HCAI_RUN_MODE, region=$env:AZURE_REGION)"

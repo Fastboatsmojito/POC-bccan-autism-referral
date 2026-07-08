@@ -1,0 +1,59 @@
+{
+  "_note": "SIMULATED synthetic directory modeling BC PLR routing targets for BCAAN/CDBC. Not real provider data. No PHI.",
+  "assessment_destinations": [
+    {
+      "id": "bcaan-vch-fraser",
+      "program": "BCAAN",
+      "name": "BCAAN — Vancouver Coastal Health & Fraser Health (Sunny Hill triage)",
+      "health_authorities": ["Vancouver Coastal Health", "Fraser Health"],
+      "form_id": "bcaan-vch-fraser-form",
+      "intake_channel": "fax",
+      "intake_fax": "SIMULATED-604-000-0001"
+    },
+    {
+      "id": "bcaan-island",
+      "program": "BCAAN",
+      "name": "BCAAN — Island Health",
+      "health_authorities": ["Island Health"],
+      "form_id": "bcaan-island-form",
+      "intake_channel": "fax",
+      "intake_fax": "SIMULATED-250-000-0002"
+    },
+    {
+      "id": "bcaan-interior",
+      "program": "BCAAN",
+      "name": "BCAAN — Interior Health",
+      "health_authorities": ["Interior Health"],
+      "form_id": "bcaan-interior-form",
+      "intake_channel": "fax",
+      "intake_fax": "SIMULATED-250-000-0003"
+    },
+    {
+      "id": "nhan-northern",
+      "program": "BCAAN",
+      "name": "Northern Health Assessment Network (NHAN) — BCAAN",
+      "health_authorities": ["Northern Health"],
+      "form_id": "nhan-form",
+      "intake_channel": "fax",
+      "intake_fax": "SIMULATED-250-000-0004"
+    },
+    {
+      "id": "cdbc-vch-fraser",
+      "program": "CDBC",
+      "name": "CDBC — Vancouver Coastal Health & Fraser Health",
+      "health_authorities": ["Vancouver Coastal Health", "Fraser Health"],
+      "form_id": "cdbc-vch-fraser-form",
+      "intake_channel": "fax",
+      "intake_fax": "SIMULATED-604-000-0005"
+    }
+  ],
+  "econsult_specialists": [
+    {
+      "id": "econsult-dev-peds-race",
+      "service": "RACE - Developmental Pediatrics",
+      "modality": "eConsult",
+      "typical_response": "within 2 hours (telephone) / 1-2 business days (async)",
+      "use_when": "advice-seeking or uncertain autism query before a full referral"
+    }
+  ]
+}

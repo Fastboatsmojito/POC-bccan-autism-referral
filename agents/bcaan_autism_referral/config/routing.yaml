@@ -1,0 +1,38 @@
+# BCAAN vs CDBC routing + referrer rules + health-authority form mapping.
+# Grounded in BCAAN/CDBC referral pages (see ../grounding.md). Rules are intentionally
+# transparent/auditable; the agent explains which rule fired and cites the grounding source.
+
+programs:
+  BCAAN:
+    description: Diagnostic assessment for suspected Autism Spectrum Disorder.
+    referrer_roles: [physician, pediatrician, child_psychiatrist, nurse_practitioner]
+  CDBC:
+    description: >-
+      Complex Developmental & Behavioural Conditions assessment (multiple functional domains,
+      incl. FASD / prenatal substance exposure).
+    referrer_roles: [pediatrician, child_psychiatrist]  # exceptions exist based on access
+    prefers_before_referral: [hearing_test, vision_test]
+
+# First matching rule decides the program. Conditions reference boolean/known scenario fields.
+routing_rules:
+  - id: fasd_to_cdbc
+    when: { fasd_concern: true }
+    route_to: CDBC
+    rationale: "Known/suspected prenatal substance exposure aligns with CDBC (incl. FASD)."
+  - id: multidomain_to_cdbc
+    when: { multiple_functional_domains: true, primary_autism_query: false }
+    route_to: CDBC
+    rationale: "Broad complex developmental/behavioural picture rather than a primary autism query."
+  - id: autism_to_bcaan
+    when: { primary_autism_query: true }
+    route_to: BCAAN
+    rationale: "Primary suspected autism query."
+  - id: default_bcaan
+    when: {}
+    route_to: BCAAN
+    rationale: "Default to BCAAN when the primary concern is autism symptoms."
+
+# Eligibility gates applied regardless of program.
+eligibility:
+  max_age_years: 19          # up to 19th birthday
+  require_bc_resident: true

@@ -1,0 +1,48 @@
+# Agent manifest — BCAAN Autism Referral (BC).
+# Consumed by the Foundry Agent Service deployment (see /deploy). Model + instructions +
+# bound MCP tools + policy + eval reference. Managed identity only (no keys).
+
+name: bcaan-autism-referral
+display_name: BCAAN Autism Referral Coordinator (BC)
+version: 0.1.0
+description: >-
+  Intakes, validates, routes, and structures pediatric autism / neurodevelopmental referrals
+  to BCAAN or CDBC across BC health authorities; offers eConsult alternatives. Drafts only;
+  a human approves before anything is finalized.
+
+model:
+  deployment: ${FOUNDRY_MODEL_DEPLOYMENT}   # in-region deployment in the existing LZ
+  # Keep temperature low for deterministic, auditable coordination behavior.
+  parameters:
+    temperature: 0.1
+    top_p: 0.95
+
+# Multi-agent (MAF connected agents) orchestrated by the Referral Coordinator.
+orchestration:
+  type: connected_agents
+  orchestrator: referral_coordinator
+  sub_agents:
+    - intake              # extract structured CA:eReC ServiceRequest from note/order
+    - completeness        # check packet vs. config/completeness.yaml
+    - routing_triage      # BCAAN vs CDBC + health-authority form + eligibility + urgency
+    - coding              # ICD-10-CA / SNOMED CT-CA referral-reason coding
+    - econsult_advisor    # decide/draft an eConsult alternative
+  human_in_the_loop: required   # approval gate before finalize/transmit
+
+# Shared MCP skills bound as tools (see /skills).
+tools:
+  - fhir-access
+  - terminology
+  - grounding
+  - deid-consent
+  - approval-hitl
+  - provider-directory
+
+policy:
+  phi: synthetic_only            # demos never use real PHI
+  data_residency: canada
+  auto_submit: false             # never transmit without HITL approval
+  guardrails_ref: eval/guardrails.yaml
+
+grounding_ref: grounding.md
+eval_ref: eval/

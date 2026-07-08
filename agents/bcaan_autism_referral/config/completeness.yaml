@@ -1,0 +1,43 @@
+# Referral completeness requirements for BCAAN / CDBC.
+# Each item: whether it applies (condition) and which scenario field must be truthy.
+# The agent lists any unmet item as a GAP the referrer should resolve BEFORE submission,
+# which is the core waste-reduction lever (avoid decline / "need more info").
+
+requirements:
+  - id: completed_form
+    label: Fully completed health-authority referral form
+    applies: always
+    requires_field: form_completed
+    program: any
+
+  - id: consult_report_direct
+    label: Detailed consult report based on DIRECT interaction (not phone/telehealth only)
+    applies: always
+    requires_field: consult_report_direct_interaction
+    program: any
+
+  - id: dev_medical_history
+    label: Known medical & developmental history (language, motor, cognition)
+    applies: always
+    requires_field: developmental_history_included
+    program: any
+
+  - id: community_letter_over5
+    label: Community-provider letter describing autism concerns (required for age > 5)
+    applies: age_over_5
+    requires_field: community_provider_letter
+    program: BCAAN
+
+  - id: hearing_vision_cdbc
+    label: Hearing & vision testing completed before referral (CDBC preference)
+    applies: program_cdbc
+    requires_field: hearing_vision_done
+    program: CDBC
+
+# Urgency triage hints (routine vs expedited). BCAAN/CDBC process in order received; urgent
+# MENTAL HEALTH concerns should be redirected to appropriate services, not this pathway.
+urgency:
+  redirect_if_field: acute_mental_health_risk
+  redirect_message: >-
+    Acute/urgent mental health risk detected — redirect to appropriate urgent/emergent mental
+    health services rather than the BCAAN/CDBC assessment pathway.

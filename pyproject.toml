@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "healthcareai-catalog"
+version = "0.1.0"
+description = "Catalog of healthcare AI agents (MAF + MCP) on Azure Foundry/Fabric."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary - Microsoft internal" }
+
+dependencies = [
+    # Agent runtime
+    "agent-framework",              # Microsoft Agent Framework (MAF)
+    # Model Context Protocol (skills as tools)
+    "mcp>=1.2.0",
+    # Azure integration
+    "azure-identity>=1.17",         # managed identity / DefaultAzureCredential (no keys)
+    "azure-ai-projects>=1.0.0b1",   # Foundry project + Agent Service
+    "azure-search-documents>=11.5", # grounding retrieval (Azure AI Search)
+    # FHIR / data models & validation
+    "fhir.resources>=7.1.0",        # FHIR R4 resource models (CA:eReC builds on R4)
+    "pydantic>=2.6",
+    "pyyaml>=6.0",
+    # Observability
+    "opentelemetry-sdk>=1.25",
+    "azure-monitor-opentelemetry>=1.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.5",
+    "mypy>=1.10",
+]
+teams = [
+    "aiohttp>=3.9",
+    "botbuilder-core>=4.16",
+    "botbuilder-integration-aiohttp>=4.16",
+    "botbuilder-schema>=4.16",
+]
+
+[tool.setuptools.packages.find]
+include = ["skills*", "agents*", "delivery*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["agents", "skills"]

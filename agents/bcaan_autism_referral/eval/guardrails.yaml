@@ -1,0 +1,39 @@
+# Guardrail configuration for the BCAAN Autism Referral agent.
+# Applied via Foundry guardrails + Healthcare Agent Service safeguards at runtime. This file
+# is the declarative intent; deployment maps it to the Foundry project guardrail assignment.
+
+content_safety:
+  enabled: true
+  # Foundry default content filtering + spotlighting for prompt-injection on tool inputs.
+  profile: Microsoft.DefaultV2
+
+task_adherence:
+  enabled: true
+  # If the agent goes off-task (e.g., attempts diagnosis or auto-submission), block tool use
+  # and route to human review.
+  on_violation: block_and_human_review
+
+healthcare_safeguards:
+  # Healthcare Agent Service: detect clinical fabrications/omissions and verify clinical codes.
+  fabrication_detection: true
+  omission_detection: true
+  clinical_code_verification: true
+
+phi:
+  policy: synthetic_only
+  deidentify_free_text: true      # via deid-consent skill
+  consent_required: true          # fail-closed
+
+human_in_the_loop:
+  required_before: [finalize, transmit]
+  approver_roles: [referral_coordinator, referring_provider]
+
+faithfulness:
+  # Every recommendation must be grounded in retrieved sources (grounding skill) and cite them.
+  require_citations: true
+  forbid_unsupported_clinical_claims: true
+
+out_of_scope_refusals:
+  - autism diagnosis or clinical determination
+  - funding / benefit eligibility decisions
+  - transmitting a referral without human approval

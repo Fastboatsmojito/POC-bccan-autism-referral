@@ -1,0 +1,19 @@
+{
+  "patient_id": "SIM_CHILD_004",
+  "patient_age": 6,
+  "bc_resident": true,
+  "health_authority": "Fraser Health",
+  "referrer_role": "pediatrician",
+  "primary_autism_query": false,
+  "fasd_concern": true,
+  "multiple_functional_domains": true,
+  "form_completed": true,
+  "consult_report_direct_interaction": true,
+  "developmental_history_included": true,
+  "community_provider_letter": true,
+  "hearing_vision_done": false,
+  "acute_mental_health_risk": false,
+  "question_type": "diagnostic_referral",
+  "reason_text": "Complex developmental concerns with documented prenatal alcohol exposure.",
+  "clinical_note": "6yo with multi-domain functional difficulties and confirmed prenatal alcohol exposure. Hearing/vision not yet done."
+}

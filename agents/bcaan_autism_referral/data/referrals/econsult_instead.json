@@ -1,0 +1,19 @@
+{
+  "patient_id": "SIM_CHILD_005",
+  "patient_age": 2,
+  "bc_resident": true,
+  "health_authority": "Island Health",
+  "referrer_role": "physician",
+  "primary_autism_query": false,
+  "fasd_concern": false,
+  "multiple_functional_domains": false,
+  "form_completed": false,
+  "consult_report_direct_interaction": true,
+  "developmental_history_included": true,
+  "community_provider_letter": false,
+  "hearing_vision_done": false,
+  "acute_mental_health_risk": false,
+  "question_type": "advice",
+  "reason_text": "Unsure whether presentation warrants a full autism assessment referral.",
+  "clinical_note": "2yo with mild speech delay, otherwise developing typically. Seeking specialist advice before referring."
+}

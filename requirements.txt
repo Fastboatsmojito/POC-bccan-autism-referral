@@ -1,0 +1,18 @@
+# Runtime dependencies (see pyproject.toml for the authoritative list).
+# Pin exact versions in CI once validated against the Foundry/MAF release you target.
+agent-framework
+mcp>=1.2.0
+azure-identity>=1.17
+azure-ai-projects>=1.0.0b1
+azure-search-documents>=11.5
+fhir.resources>=7.1.0
+pydantic>=2.6
+pyyaml>=6.0
+opentelemetry-sdk>=1.25
+azure-monitor-opentelemetry>=1.6
+
+# Teams delivery adapter (optional; also in pyproject [teams] extra)
+aiohttp>=3.9
+botbuilder-core>=4.16
+botbuilder-integration-aiohttp>=4.16
+botbuilder-schema>=4.16

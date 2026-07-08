@@ -1,0 +1,19 @@
+{
+  "patient_id": "SIM_CHILD_003",
+  "patient_age": 3,
+  "bc_resident": true,
+  "health_authority": "Interior Health",
+  "referrer_role": "physician",
+  "primary_autism_query": true,
+  "fasd_concern": false,
+  "multiple_functional_domains": false,
+  "form_completed": true,
+  "consult_report_direct_interaction": false,
+  "developmental_history_included": false,
+  "community_provider_letter": false,
+  "hearing_vision_done": false,
+  "acute_mental_health_risk": false,
+  "question_type": "diagnostic_referral",
+  "reason_text": "Query autism; caregiver phone report of delayed speech.",
+  "clinical_note": "Assessment based on telephone conversation with parent only. No in-person interaction yet."
+}

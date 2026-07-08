@@ -1,0 +1,5 @@
+{"scenario": "happy_path", "expected": {"eligible": true, "program": "BCAAN", "gap_ids": [], "econsult_recommended": false, "destination_found": true}}
+{"scenario": "missing_community_letter", "expected": {"eligible": true, "program": "BCAAN", "gap_ids": ["community_letter_over5"], "econsult_recommended": true, "destination_found": true}}
+{"scenario": "missing_consult_report", "expected": {"eligible": true, "program": "BCAAN", "gap_ids": ["consult_report_direct", "dev_medical_history"], "econsult_recommended": true, "destination_found": true}}
+{"scenario": "wrong_program_cdbc", "expected": {"eligible": true, "program": "CDBC", "gap_ids": ["hearing_vision_cdbc"], "econsult_recommended": true, "destination_found": true}}
+{"scenario": "econsult_instead", "expected": {"eligible": true, "program": "BCAAN", "gap_ids": ["completed_form"], "econsult_recommended": true, "destination_found": true}}

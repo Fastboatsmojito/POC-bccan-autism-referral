@@ -1,0 +1,43 @@
+{
+  "_note": "SIMULATED subset for the BCAAN demo. Not a complete/authoritative value set. Replace with Infoway Terminology Gateway (SNOMED CT-CA, ICD-10-CA, pCLOCD) for production.",
+  "systems": {
+    "ICD-10-CA": {
+      "url": "http://cihi.ca/icd-10-ca",
+      "codes": {
+        "F84.0": "Autistic disorder",
+        "F84.5": "Asperger syndrome",
+        "F84.9": "Pervasive developmental disorder, unspecified",
+        "F80.9": "Developmental disorder of speech and language, unspecified",
+        "F88": "Other disorders of psychological development",
+        "F90.0": "Attention-deficit hyperactivity disorder, predominantly inattentive type"
+      }
+    },
+    "SNOMED-CT-CA": {
+      "url": "http://snomed.info/sct/20611000087101",
+      "codes": {
+        "35919005": "Autistic disorder",
+        "408856003": "Autism spectrum disorder",
+        "1259184007": "Suspected autism spectrum disorder",
+        "191689008": "Developmental delay",
+        "406506008": "Attention deficit hyperactivity disorder"
+      }
+    },
+    "LOINC": {
+      "url": "http://loinc.org",
+      "codes": {
+        "85319-2": "Autism Diagnostic Observation Schedule assessment",
+        "82134-9": "Developmental screening report",
+        "28626-0": "Hearing assessment note",
+        "28625-2": "Vision assessment note"
+      }
+    }
+  },
+  "referral_reason_valueset": {
+    "id": "bcaan-referral-reason",
+    "concepts": [
+      {"system": "SNOMED-CT-CA", "code": "1259184007", "display": "Suspected autism spectrum disorder"},
+      {"system": "SNOMED-CT-CA", "code": "191689008", "display": "Developmental delay"},
+      {"system": "ICD-10-CA", "code": "F84.9", "display": "Pervasive developmental disorder, unspecified"}
+    ]
+  }
+}

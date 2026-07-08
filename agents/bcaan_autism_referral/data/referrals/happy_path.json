@@ -1,0 +1,19 @@
+{
+  "patient_id": "SIM_CHILD_001",
+  "patient_age": 4,
+  "bc_resident": true,
+  "health_authority": "Fraser Health",
+  "referrer_role": "physician",
+  "primary_autism_query": true,
+  "fasd_concern": false,
+  "multiple_functional_domains": false,
+  "form_completed": true,
+  "consult_report_direct_interaction": true,
+  "developmental_history_included": true,
+  "community_provider_letter": false,
+  "hearing_vision_done": true,
+  "acute_mental_health_risk": false,
+  "question_type": "diagnostic_referral",
+  "reason_text": "Suspected autism spectrum disorder; social communication delay and repetitive behaviours.",
+  "clinical_note": "4yo seen in clinic. Direct interaction observed limited eye contact, repetitive lining of toys. Caregiver reports delayed speech. Contact 604-555-0142."
+}
