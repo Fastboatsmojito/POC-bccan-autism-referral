@@ -23,7 +23,7 @@ skills that ride Microsoft's existing GA healthcare AI stack.**
 
 ## 2. Who we are
 
-A team of **3 Azure engineers at Microsoft**:
+A team of **Azure Solution Engineers at Microsoft**:
 
 | Role | Owns |
 |------|------|
