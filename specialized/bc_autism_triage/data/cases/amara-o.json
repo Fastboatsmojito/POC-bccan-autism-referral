@@ -1,0 +1,76 @@
+{
+  "id": "amara-o",
+  "pseudonym": "Amara O.",
+  "age": 6,
+  "health_authority": "Northern Health",
+  "referrer_role": "Pediatrician",
+  "signal": "autism_likely",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Pediatrician letter",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Pediatric consultation. Persistent difficulty with reciprocal social interaction. Repetitive behaviours and insistence on sameness. Concerns present across home and school."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Grade 1 report",
+      "type": "School record",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Grade 1 report. Amara has limited spontaneous peer interaction and strong dependence on classroom routine. Difficulty with unstructured play."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Parent questionnaire",
+      "type": "Parent questionnaire",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Parent questionnaire. Strong sensory sensitivities to noise and light. Intense, narrow interests. Distress when routines change."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Persistent difficulty with reciprocal social interaction.", "citations": ["c1"] },
+      { "n": 2, "kind": "finding", "text": "Repetitive behaviours and insistence on sameness.", "citations": ["c2"] },
+      { "n": 3, "kind": "finding", "text": "Concerns consistent across home and school.", "citations": ["c3"] },
+      { "n": 4, "kind": "finding", "text": "Limited peer interaction and dependence on routine at school.", "citations": ["c4", "c5"] },
+      { "n": 5, "kind": "finding", "text": "Sensory sensitivities and intense, narrow interests.", "citations": ["c6", "c7"] }
+    ],
+    "timeline": [
+      { "year": 2024, "label": "Grade 1 report", "note": "Limited peer interaction, routine dependence", "doc": "doc2" },
+      { "year": 2025, "label": "Pediatrician letter", "note": "Multi-domain, cross-setting concerns", "doc": "doc1" },
+      { "year": 2025, "label": "Parent questionnaire", "note": "Sensory sensitivities, narrow interests", "doc": "doc3" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "high", "score": 0.85 },
+      { "domain": "restricted_repetitive", "level": "high", "score": 0.85 }
+    ],
+    "differential": [],
+    "expert_note": "Clear multi-domain, cross-setting evidence supports an autism spectrum question. Packet appears complete for assessment."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "Pediatrician letter, 2025", "snippet": "Persistent difficulty with reciprocal social interaction" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "Pediatrician letter, 2025", "snippet": "Repetitive behaviours and insistence on sameness" },
+    { "id": "c3", "doc": "doc1", "page": 1, "label": "Pediatrician letter, 2025", "snippet": "Concerns present across home and school" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "Grade 1 report, 2024", "snippet": "limited spontaneous peer interaction and strong dependence on classroom routine" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "Grade 1 report, 2024", "snippet": "Difficulty with unstructured play" },
+    { "id": "c6", "doc": "doc3", "page": 1, "label": "Parent questionnaire, 2025", "snippet": "Strong sensory sensitivities to noise and light" },
+    { "id": "c7", "doc": "doc3", "page": 1, "label": "Parent questionnaire, 2025", "snippet": "Intense, narrow interests" }
+  ]
+}

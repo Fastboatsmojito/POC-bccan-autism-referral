@@ -1,0 +1,78 @@
+{
+  "id": "owen-b",
+  "pseudonym": "Owen B.",
+  "age": 5,
+  "health_authority": "Island Health",
+  "referrer_role": "Pediatrician",
+  "signal": "consider_differential",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Child Development Centre report",
+      "type": "CDC report",
+      "year": 2023,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Child Development Centre assessment. Global developmental delay across motor, language, and cognitive domains. Skills are broadly delayed rather than uneven. Warm and socially interested with familiar adults."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Psychology note",
+      "type": "Psychoeducational report",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Psychology note. Cognitive and adaptive skills are significantly below age expectations. Social interest is present but play is developmentally young. No clear restricted or repetitive behaviours reported."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Pediatrician letter",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Pediatric letter. Query autism versus global developmental delay and intellectual disability. Recommend assessment that accounts for overall developmental level."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Global developmental delay across motor, language, and cognition.", "citations": ["c1", "c4"] },
+      { "n": 2, "kind": "finding", "text": "Delays broadly even rather than uneven.", "citations": ["c2"] },
+      { "n": 3, "kind": "finding", "text": "Social interest present; play developmentally young.", "citations": ["c3", "c5"] },
+      { "n": 4, "kind": "gap", "text": "Restricted / repetitive behaviours not clearly reported.", "citations": ["c6"] },
+      { "n": 5, "kind": "finding", "text": "Autism versus global developmental delay / intellectual disability query.", "citations": ["c7"] }
+    ],
+    "timeline": [
+      { "year": 2023, "label": "CDC report", "note": "Global developmental delay", "doc": "doc1" },
+      { "year": 2024, "label": "Psychology note", "note": "Below-age cognition, social interest present", "doc": "doc2" },
+      { "year": 2025, "label": "Pediatrician letter", "note": "Autism vs GDD/ID query", "doc": "doc3" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "mixed", "score": 0.4 },
+      { "domain": "restricted_repetitive", "level": "low", "score": 0.15 }
+    ],
+    "differential": [
+      { "label": "Global developmental delay / intellectual disability", "strength": "strong", "citations": ["c1", "c4"] }
+    ],
+    "expert_note": "Even, global delay with preserved social interest points toward developmental delay/ID; autism-specific restricted/repetitive evidence is limited. Assessment should account for developmental level."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "CDC report, 2023", "snippet": "Global developmental delay across motor, language, and cognitive domains" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "CDC report, 2023", "snippet": "Skills are broadly delayed rather than uneven" },
+    { "id": "c3", "doc": "doc1", "page": 1, "label": "CDC report, 2023", "snippet": "Warm and socially interested with familiar adults" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "Psychology note, 2024", "snippet": "Cognitive and adaptive skills are significantly below age expectations" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "Psychology note, 2024", "snippet": "Social interest is present but play is developmentally young" },
+    { "id": "c6", "doc": "doc2", "page": 1, "label": "Psychology note, 2024", "snippet": "No clear restricted or repetitive behaviours reported" },
+    { "id": "c7", "doc": "doc3", "page": 1, "label": "Pediatrician letter, 2025", "snippet": "Query autism versus global developmental delay" }
+  ]
+}

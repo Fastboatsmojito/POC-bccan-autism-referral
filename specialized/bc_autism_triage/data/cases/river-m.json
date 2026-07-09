@@ -1,0 +1,73 @@
+{
+  "id": "river-m",
+  "pseudonym": "River M.",
+  "age": 7,
+  "health_authority": "Vancouver Coastal",
+  "referrer_role": "Pediatrician",
+  "signal": "autism_likely",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Child Development Centre report",
+      "type": "CDC report",
+      "year": 2020,
+      "pages": [
+        {
+          "page": 2,
+          "text": "Developmental assessment at age 3. Notable delay in expressive language with limited use of gestures to communicate. Reduced response to name and limited shared eye contact during play. Repetitive lining up of toys observed throughout the session, with distress at changes to routine. Recommend referral for further neurodevelopmental evaluation."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Pediatrician letter",
+      "type": "Consult report",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Pediatric consultation based on direct interaction. Persistent difficulties with reciprocal social interaction and restricted, repetitive interests across settings. Parents and school report insistence on sameness and strong sensory reactivity to sound. Concerns are consistent across home and school. Referral for autism assessment is appropriate."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Report card, Grade 1",
+      "type": "School record",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Grade 1 report. River engages deeply with preferred topics and benefits from predictable routines. Teacher notes limited spontaneous peer interaction and difficulty with transitions between activities. Responds well to visual schedules."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Early expressive-language delay with reduced response to name and eye contact.", "citations": ["c1"] },
+      { "n": 2, "kind": "finding", "text": "Restricted, repetitive interests and insistence on sameness across settings.", "citations": ["c2", "c4"] },
+      { "n": 3, "kind": "finding", "text": "Concerns consistent across home and school; consult based on direct interaction.", "citations": ["c3"] },
+      { "n": 4, "kind": "finding", "text": "Strong sensory reactivity to sound.", "citations": ["c2"] },
+      { "n": 5, "kind": "finding", "text": "Difficulty with transitions; responds to visual schedules.", "citations": ["c4"] }
+    ],
+    "timeline": [
+      { "year": 2020, "label": "CDC report", "note": "Language delay, repetitive play", "doc": "doc1" },
+      { "year": 2024, "label": "Pediatrician letter", "note": "Multi-domain, cross-setting concerns", "doc": "doc2" },
+      { "year": 2024, "label": "Report card", "note": "Routine-dependence, limited peer interaction", "doc": "doc3" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "high", "score": 0.85 },
+      { "domain": "restricted_repetitive", "level": "high", "score": 0.8 }
+    ],
+    "differential": [],
+    "expert_note": "Multi-domain, cross-setting evidence aligns with an autism spectrum question. Packet appears complete for a direct-interaction consult."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 2, "label": "CDC report, 2020", "snippet": "Reduced response to name and limited shared eye contact" },
+    { "id": "c2", "doc": "doc2", "page": 1, "label": "Pediatrician letter, 2024", "snippet": "restricted, repetitive interests across settings" },
+    { "id": "c3", "doc": "doc2", "page": 1, "label": "Pediatrician letter, 2024", "snippet": "Concerns are consistent across home and school" },
+    { "id": "c4", "doc": "doc3", "page": 1, "label": "Report card, 2024", "snippet": "difficulty with transitions between activities" }
+  ]
+}

@@ -1,0 +1,22 @@
+# DSM-5 domains referenced as CONCEPTS only (APA text is copyrighted and not reproduced).
+# Used to structure the domain map shown in the brief.
+
+version: concepts-0.1
+
+domains:
+  - id: social_communication
+    label: Social communication & interaction
+    concept: Deficits in social-emotional reciprocity, nonverbal communication, and relationships.
+  - id: restricted_repetitive
+    label: Restricted / repetitive behaviour
+    concept: Stereotyped behaviours, insistence on sameness, restricted interests, sensory reactivity.
+
+levels:
+  - id: low
+    label: Low / limited evidence
+  - id: mixed
+    label: Mixed / partial evidence
+  - id: high
+    label: Strong evidence
+  - id: untested
+    label: Not assessed

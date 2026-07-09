@@ -1,0 +1,61 @@
+{
+  "id": "kai-n",
+  "pseudonym": "Kai N.",
+  "age": 18,
+  "health_authority": "Vancouver Coastal",
+  "referrer_role": "General practitioner",
+  "signal": "needs_info",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Family physician note",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Family physician note. Eighteen-year-old presenting with social and sensory concerns. No childhood developmental records are available. Corroboration of early history is needed for assessment."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Self-report questionnaire",
+      "type": "Parent questionnaire",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Self-report questionnaire. Describes long-standing difficulty with social situations and strong need for routine. Reports sensory sensitivities. Childhood onset is likely but not documented."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Long-standing social difficulty and strong need for routine (self-reported).", "citations": ["c3"] },
+      { "n": 2, "kind": "finding", "text": "Sensory sensitivities reported.", "citations": ["c4"] },
+      { "n": 3, "kind": "gap", "text": "No childhood developmental records available.", "citations": ["c1"] },
+      { "n": 4, "kind": "gap", "text": "Childhood onset likely but not documented; corroboration needed.", "citations": ["c5", "c2"] },
+      { "n": 5, "kind": "finding", "text": "Presents at the upper edge of the service age range (18).", "citations": ["c1"] }
+    ],
+    "timeline": [
+      { "year": 2025, "label": "GP note", "note": "Adult presentation, no childhood records", "doc": "doc1" },
+      { "year": 2025, "label": "Self-report", "note": "Social difficulty, routine, sensory", "doc": "doc2" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "mixed", "score": 0.5 },
+      { "domain": "restricted_repetitive", "level": "mixed", "score": 0.4 }
+    ],
+    "differential": [],
+    "expert_note": "Self-reported features are consistent with an autism question, but developmental (childhood-onset) evidence is absent and must be corroborated. Gather collateral history and confirm the case falls within the service's age scope before booking."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "GP note, 2025", "snippet": "No childhood developmental records are available" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "GP note, 2025", "snippet": "Corroboration of early history is needed for assessment" },
+    { "id": "c3", "doc": "doc2", "page": 1, "label": "Self-report, 2025", "snippet": "long-standing difficulty with social situations and strong need for routine" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "Self-report, 2025", "snippet": "Reports sensory sensitivities" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "Self-report, 2025", "snippet": "Childhood onset is likely but not documented" }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "eli-r",
+  "pseudonym": "Eli R.",
+  "age": 4,
+  "health_authority": "Northern Health",
+  "referrer_role": "Pediatrician",
+  "signal": "autism_likely",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Child Development Centre report",
+      "type": "CDC report",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Child Development Centre assessment at age 3. Expressive and receptive language delay noted. Limited joint attention and reduced pointing to share interest. Repetitive play with strong preference for spinning objects."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Speech-language assessment",
+      "type": "SLP assessment",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Speech-language assessment. Minimal use of gestures for communication. Echolalia noted, with repetition of phrases out of context. Functional communication is limited for age."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Pediatrician letter",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Pediatric consultation. Restricted interests and insistence on sameness reported at home and preschool. Strong sensory sensitivities to noise. Findings are consistent across settings. Referral for autism assessment recommended."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Expressive and receptive language delay with limited joint attention.", "citations": ["c1", "c2"] },
+      { "n": 2, "kind": "finding", "text": "Repetitive play and preference for spinning objects.", "citations": ["c3"] },
+      { "n": 3, "kind": "finding", "text": "Minimal gestures and echolalia on speech-language assessment.", "citations": ["c4", "c5"] },
+      { "n": 4, "kind": "finding", "text": "Restricted interests and insistence on sameness across settings.", "citations": ["c6", "c8"] },
+      { "n": 5, "kind": "finding", "text": "Strong sensory sensitivities to noise.", "citations": ["c7"] }
+    ],
+    "timeline": [
+      { "year": 2024, "label": "CDC report", "note": "Language delay, limited joint attention", "doc": "doc1" },
+      { "year": 2025, "label": "SLP assessment", "note": "Minimal gestures, echolalia", "doc": "doc2" },
+      { "year": 2025, "label": "Pediatrician letter", "note": "Cross-setting restricted interests, sensory", "doc": "doc3" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "high", "score": 0.9 },
+      { "domain": "restricted_repetitive", "level": "high", "score": 0.85 }
+    ],
+    "differential": [],
+    "expert_note": "Concordant multi-source evidence across language, social communication, and repetitive behaviour supports an autism spectrum question. Packet appears complete."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "CDC report, 2024", "snippet": "Expressive and receptive language delay noted" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "CDC report, 2024", "snippet": "Limited joint attention and reduced pointing to share interest" },
+    { "id": "c3", "doc": "doc1", "page": 1, "label": "CDC report, 2024", "snippet": "Repetitive play with strong preference for spinning objects" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "SLP assessment, 2025", "snippet": "Minimal use of gestures for communication" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "SLP assessment, 2025", "snippet": "Echolalia noted" },
+    { "id": "c6", "doc": "doc3", "page": 1, "label": "Pediatrician letter, 2025", "snippet": "Restricted interests and insistence on sameness" },
+    { "id": "c7", "doc": "doc3", "page": 1, "label": "Pediatrician letter, 2025", "snippet": "sensory sensitivities to noise" },
+    { "id": "c8", "doc": "doc3", "page": 1, "label": "Pediatrician letter, 2025", "snippet": "consistent across settings" }
+  ]
+}

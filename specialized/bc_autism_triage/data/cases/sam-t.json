@@ -1,0 +1,95 @@
+{
+  "id": "sam-t",
+  "pseudonym": "Sam T.",
+  "age": 17,
+  "health_authority": "Fraser Health",
+  "referrer_role": "Nurse practitioner",
+  "signal": "consider_differential",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Child Development Centre intake",
+      "type": "CDC report",
+      "year": 2013,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Child Development Centre intake summary. Presenting at age 4 for a general developmental review at the request of the family physician. Early language milestones were within normal limits, with first words before 15 months and short phrases by age two. Gross and fine motor milestones reported as age-appropriate. Parents describe a sociable child who seeks out interaction with familiar adults. No significant concerns regarding reciprocal social interest at this time. Recommend routine developmental monitoring."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Report card, Grade 4",
+      "type": "School record",
+      "year": 2019,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Grade 4 progress report. Sam is a capable student who works well one-to-one. Teacher notes increasing discomfort in noisy group settings and a tendency to withdraw during unstructured social time such as recess. Sensory sensitivities to noise and crowding were noted by the classroom teacher. Academic performance is solid across subjects. Recommend check-in with school counsellor regarding social comfort."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Psychiatry consultation",
+      "type": "Psychiatry assessment",
+      "year": 2021,
+      "pages": [
+        {
+          "page": 3,
+          "text": "History of presenting concerns. The family reports longstanding shyness that intensified in early adolescence, with avoidance of group activities and marked worry about being judged by peers."
+        },
+        {
+          "page": 4,
+          "text": "Clinical impression. The clinical picture at age 12 raised a query of autism spectrum, though anxiety features were also prominent and appeared to better account for the social avoidance. Social interest and one-to-one reciprocity appeared preserved. Recommend re-evaluation if concerns persist; consider anxiety-focused supports in the interim."
+        }
+      ]
+    },
+    {
+      "id": "doc4",
+      "title": "Counselling note, Grade 11",
+      "type": "School record",
+      "year": 2023,
+      "pages": [
+        {
+          "page": 1,
+          "text": "School counselling note. Sam continues to describe significant anxiety in social and evaluative situations, with physical symptoms before presentations. Reports close friendships with a small group and enjoys shared interests with peers. No formal cognitive or psychoeducational testing has been completed to date. Family requesting guidance on next steps for assessment."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Autism spectrum was raised at age 12 but not pursued afterward.", "citations": ["c3"] },
+      { "n": 2, "kind": "finding", "text": "Strong, longstanding social-anxiety pattern intensifying in adolescence.", "citations": ["c4", "c5"] },
+      { "n": 3, "kind": "gap", "text": "No formal cognitive or psychoeducational testing on file.", "citations": ["c6"] },
+      { "n": 4, "kind": "finding", "text": "Early language and motor milestones were within normal limits.", "citations": ["c1"] },
+      { "n": 5, "kind": "finding", "text": "School records note sensory sensitivities and social withdrawal.", "citations": ["c2"] }
+    ],
+    "timeline": [
+      { "year": 2013, "label": "CDC intake", "note": "Early language within normal limits", "doc": "doc1" },
+      { "year": 2019, "label": "Report card", "note": "Sensory flags, social withdrawal", "doc": "doc2" },
+      { "year": 2021, "label": "Psychiatry consult", "note": "ASD query raised + anxiety prominent", "doc": "doc3" },
+      { "year": 2023, "label": "Counselling note", "note": "Ongoing social anxiety", "doc": "doc4" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "mixed", "score": 0.55 },
+      { "domain": "restricted_repetitive", "level": "low", "score": 0.2 }
+    ],
+    "differential": [
+      { "label": "Social anxiety", "strength": "moderate", "citations": ["c3", "c4"] },
+      { "label": "Intellectual disability", "strength": "untested", "citations": ["c6"] }
+    ],
+    "expert_note": "Presentation overlaps social anxiety; social interest and reciprocity appear preserved. A psychiatric/developmental review may clarify autism vs. anxiety before committing an assessment slot."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "CDC intake, 2013", "snippet": "Early language milestones were within normal limits" },
+    { "id": "c2", "doc": "doc2", "page": 1, "label": "Report card, 2019", "snippet": "Sensory sensitivities to noise and crowding were noted" },
+    { "id": "c3", "doc": "doc3", "page": 4, "label": "Psychiatry consult, 2021", "snippet": "raised a query of autism spectrum" },
+    { "id": "c4", "doc": "doc4", "page": 1, "label": "Counselling note, 2023", "snippet": "significant anxiety in social and evaluative situations" },
+    { "id": "c5", "doc": "doc3", "page": 3, "label": "Psychiatry consult, 2021", "snippet": "longstanding shyness that intensified in early adolescence" },
+    { "id": "c6", "doc": "doc4", "page": 1, "label": "Counselling note, 2023", "snippet": "No formal cognitive or psychoeducational testing has been completed" }
+  ]
+}

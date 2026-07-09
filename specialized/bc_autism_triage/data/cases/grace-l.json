@@ -1,0 +1,78 @@
+{
+  "id": "grace-l",
+  "pseudonym": "Grace L.",
+  "age": 5,
+  "health_authority": "Interior Health",
+  "referrer_role": "Pediatrician",
+  "signal": "consider_differential",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Pediatric note",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Pediatric note. Confirmed prenatal alcohol exposure. Developmental concerns include social difficulty and poor self-regulation. Query autism versus fetal alcohol spectrum disorder."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Child Development Centre report",
+      "type": "CDC report",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Child Development Centre report. Difficulty with social interaction and emotional regulation. Some repetitive behaviours observed. Uneven developmental profile."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Preschool note",
+      "type": "School record",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Preschool note. Impulsive and difficulty sustaining peer play. Responds to consistent structure."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Confirmed prenatal alcohol exposure.", "citations": ["c1"] },
+      { "n": 2, "kind": "finding", "text": "Social difficulty and poor emotional self-regulation.", "citations": ["c4", "c2"] },
+      { "n": 3, "kind": "finding", "text": "Some repetitive behaviours; uneven developmental profile.", "citations": ["c5", "c6"] },
+      { "n": 4, "kind": "finding", "text": "Impulsive; difficulty sustaining peer play.", "citations": ["c7"] },
+      { "n": 5, "kind": "finding", "text": "Autism versus fetal alcohol spectrum disorder query.", "citations": ["c3"] }
+    ],
+    "timeline": [
+      { "year": 2024, "label": "CDC report", "note": "Social + regulation difficulty", "doc": "doc2" },
+      { "year": 2024, "label": "Preschool note", "note": "Impulsive, peer play difficulty", "doc": "doc3" },
+      { "year": 2025, "label": "Pediatric note", "note": "Autism vs FASD query", "doc": "doc1" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "mixed", "score": 0.5 },
+      { "domain": "restricted_repetitive", "level": "mixed", "score": 0.4 }
+    ],
+    "differential": [
+      { "label": "Fetal alcohol spectrum disorder", "strength": "strong", "citations": ["c1", "c3"] }
+    ],
+    "expert_note": "Confirmed prenatal alcohol exposure with self-regulation difficulty raises an FASD differential that overlaps with autism; both may co-occur. Assessment should be coordinated with an FASD-informed evaluation."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "Pediatric note, 2025", "snippet": "Confirmed prenatal alcohol exposure" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "Pediatric note, 2025", "snippet": "poor self-regulation" },
+    { "id": "c3", "doc": "doc1", "page": 1, "label": "Pediatric note, 2025", "snippet": "Query autism versus fetal alcohol spectrum disorder" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "CDC report, 2024", "snippet": "Difficulty with social interaction and emotional regulation" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "CDC report, 2024", "snippet": "Some repetitive behaviours observed" },
+    { "id": "c6", "doc": "doc2", "page": 1, "label": "CDC report, 2024", "snippet": "Uneven developmental profile" },
+    { "id": "c7", "doc": "doc3", "page": 1, "label": "Preschool note, 2024", "snippet": "Impulsive and difficulty sustaining peer play" }
+  ]
+}

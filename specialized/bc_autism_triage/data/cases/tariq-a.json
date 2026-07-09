@@ -1,0 +1,62 @@
+{
+  "id": "tariq-a",
+  "pseudonym": "Tariq A.",
+  "age": 10,
+  "health_authority": "Northern Health",
+  "referrer_role": "General practitioner",
+  "signal": "needs_info",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Family physician note",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Family physician note from a remote community. Parents report social difficulty and repetitive behaviours. No school observations or prior developmental assessment available. Access to specialist services is limited locally."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Parent letter",
+      "type": "Parent questionnaire",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Parent letter. Describes lining up objects and distress with change. Few close friendships. Family has not been able to access a pediatrician or psychologist locally."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Parent-reported social difficulty and repetitive behaviours.", "citations": ["c1", "c4"] },
+      { "n": 2, "kind": "finding", "text": "Few close friendships.", "citations": ["c5"] },
+      { "n": 3, "kind": "gap", "text": "No school observations or prior developmental assessment on file.", "citations": ["c2"] },
+      { "n": 4, "kind": "gap", "text": "No specialist (pediatric / psychology) assessment — limited rural access.", "citations": ["c3", "c6"] },
+      { "n": 5, "kind": "finding", "text": "Repetitive behaviours: lining up objects, distress with change.", "citations": ["c4"] }
+    ],
+    "timeline": [
+      { "year": 2025, "label": "GP note", "note": "Parent-reported concerns, no prior assessment", "doc": "doc1" },
+      { "year": 2025, "label": "Parent letter", "note": "Repetitive behaviours, access barriers", "doc": "doc2" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "mixed", "score": 0.5 },
+      { "domain": "restricted_repetitive", "level": "mixed", "score": 0.5 }
+    ],
+    "differential": [],
+    "expert_note": "Parent-reported features are suggestive, but the record lacks any structured observation or specialist input, reflecting rural access barriers. Consider facilitated observation (e.g., tele-assessment) to gather standardized evidence before pathway assignment."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "GP note, 2025", "snippet": "Parents report social difficulty and repetitive behaviours" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "GP note, 2025", "snippet": "No school observations or prior developmental assessment available" },
+    { "id": "c3", "doc": "doc1", "page": 1, "label": "GP note, 2025", "snippet": "Access to specialist services is limited locally" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "Parent letter, 2025", "snippet": "Describes lining up objects and distress with change" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "Parent letter, 2025", "snippet": "Few close friendships" },
+    { "id": "c6", "doc": "doc2", "page": 1, "label": "Parent letter, 2025", "snippet": "has not been able to access a pediatrician or psychologist locally" }
+  ]
+}

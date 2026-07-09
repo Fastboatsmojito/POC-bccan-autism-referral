@@ -1,0 +1,61 @@
+{
+  "id": "dylan-c",
+  "pseudonym": "Dylan C.",
+  "age": 9,
+  "health_authority": "Interior Health",
+  "referrer_role": "General practitioner",
+  "signal": "needs_info",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Family physician note",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Family physician note. Renewed concern about social communication at age 9. The only assessments on file are from the preschool years and are now out of date. No current school or specialist input."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Preschool screening",
+      "type": "School record",
+      "year": 2019,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Preschool screening at age 2. Mild concerns about social communication and late talking noted. Recommended monitoring and re-screening."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Renewed social-communication concern at age 9.", "citations": ["c1"] },
+      { "n": 2, "kind": "finding", "text": "Early (age 2) mild social-communication and language concerns.", "citations": ["c4"] },
+      { "n": 3, "kind": "gap", "text": "Only records on file are outdated preschool assessments.", "citations": ["c2"] },
+      { "n": 4, "kind": "gap", "text": "No current school or specialist input.", "citations": ["c3"] },
+      { "n": 5, "kind": "finding", "text": "Previous recommendation was to monitor and re-screen.", "citations": ["c5"] }
+    ],
+    "timeline": [
+      { "year": 2019, "label": "Preschool screening", "note": "Mild early concerns, monitor", "doc": "doc2" },
+      { "year": 2025, "label": "GP note", "note": "Renewed concern, records outdated", "doc": "doc1" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "low", "score": 0.3 },
+      { "domain": "restricted_repetitive", "level": "untested", "score": 0.05 }
+    ],
+    "differential": [],
+    "expert_note": "Historical concerns exist but current-functioning evidence is missing; the file relies on outdated preschool records. Request up-to-date school observations and a current developmental picture before pathway assignment."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "GP note, 2025", "snippet": "Renewed concern about social communication at age 9" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "GP note, 2025", "snippet": "The only assessments on file are from the preschool years and are now out of date" },
+    { "id": "c3", "doc": "doc1", "page": 1, "label": "GP note, 2025", "snippet": "No current school or specialist input" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "Preschool screening, 2019", "snippet": "Mild concerns about social communication and late talking noted" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "Preschool screening, 2019", "snippet": "Recommended monitoring and re-screening" }
+  ]
+}

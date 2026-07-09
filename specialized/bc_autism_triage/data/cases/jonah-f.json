@@ -1,0 +1,78 @@
+{
+  "id": "jonah-f",
+  "pseudonym": "Jonah F.",
+  "age": 12,
+  "health_authority": "Island Health",
+  "referrer_role": "School psychologist",
+  "signal": "consider_differential",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "School counsellor note",
+      "type": "Counselling note",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "School counsellor note. Social withdrawal and hypervigilance in the classroom. History of significant early adversity and multiple placement changes. Difficulty trusting adults."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Psychoeducational report",
+      "type": "Psychoeducational report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 3,
+          "text": "Psychoeducational report. Difficulty with peer relationships and reading social cues. Onset appears associated with a disrupted early environment. Query autism versus trauma-related presentation."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Teacher note",
+      "type": "School record",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Teacher note. Jonah settles and engages more when relationships are predictable and safe. Social behaviour improves markedly in a stable classroom."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Difficulty with peer relationships and reading social cues.", "citations": ["c3"] },
+      { "n": 2, "kind": "finding", "text": "Social withdrawal and hypervigilance in class.", "citations": ["c1"] },
+      { "n": 3, "kind": "finding", "text": "History of significant early adversity and multiple placement changes.", "citations": ["c2"] },
+      { "n": 4, "kind": "finding", "text": "Social behaviour improves markedly in stable, predictable settings.", "citations": ["c6", "c7"] },
+      { "n": 5, "kind": "finding", "text": "Onset associated with disrupted early environment; autism vs trauma query.", "citations": ["c4", "c5"] }
+    ],
+    "timeline": [
+      { "year": 2024, "label": "Counsellor note", "note": "Withdrawal, hypervigilance, adversity history", "doc": "doc1" },
+      { "year": 2024, "label": "Teacher note", "note": "Improves with stability", "doc": "doc3" },
+      { "year": 2025, "label": "Psychoeducational report", "note": "Autism vs trauma query", "doc": "doc2" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "mixed", "score": 0.5 },
+      { "domain": "restricted_repetitive", "level": "low", "score": 0.15 }
+    ],
+    "differential": [
+      { "label": "Trauma-related / attachment presentation", "strength": "strong", "citations": ["c2", "c4"] }
+    ],
+    "expert_note": "Social difficulties that improve markedly with safety and predictability, alongside a history of adversity, raise a trauma-related differential. Restricted/repetitive evidence is limited. Assessment should incorporate developmental and trauma history."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "Counsellor note, 2024", "snippet": "Social withdrawal and hypervigilance in the classroom" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "Counsellor note, 2024", "snippet": "History of significant early adversity and multiple placement changes" },
+    { "id": "c3", "doc": "doc2", "page": 3, "label": "Psychoeducational report, 2025", "snippet": "Difficulty with peer relationships and reading social cues" },
+    { "id": "c4", "doc": "doc2", "page": 3, "label": "Psychoeducational report, 2025", "snippet": "Onset appears associated with a disrupted early environment" },
+    { "id": "c5", "doc": "doc2", "page": 3, "label": "Psychoeducational report, 2025", "snippet": "Query autism versus trauma-related presentation" },
+    { "id": "c6", "doc": "doc3", "page": 1, "label": "Teacher note, 2024", "snippet": "settles and engages more when relationships are predictable and safe" },
+    { "id": "c7", "doc": "doc3", "page": 1, "label": "Teacher note, 2024", "snippet": "Social behaviour improves markedly in a stable classroom" }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ade-k",
+  "pseudonym": "Ade K.",
+  "age": 5,
+  "health_authority": "Interior Health",
+  "referrer_role": "Family physician",
+  "signal": "needs_info",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Family physician referral",
+      "type": "Referral letter",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Referral for autism assessment. Parents report their child is quieter than peers and slower to speak. Brief office visit only; no direct developmental observation was completed. Requesting assessment."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Preschool note",
+      "type": "School record",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Preschool observation. Participates in group activities with encouragement. Some delay in expressive language noted. No hearing or vision screening on file. Recommend developmental follow-up."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Reported expressive-language delay; limited direct observation available.", "citations": ["c2"] },
+      { "n": 2, "kind": "gap", "text": "Consult report is not based on direct interaction (brief office visit only).", "citations": ["c1"] },
+      { "n": 3, "kind": "gap", "text": "No hearing or vision screening on file.", "citations": ["c3"] },
+      { "n": 4, "kind": "gap", "text": "Developmental and medical history not documented.", "citations": [] },
+      { "n": 5, "kind": "gap", "text": "Community-provider letter status unclear.", "citations": [] }
+    ],
+    "timeline": [
+      { "year": 2025, "label": "FP referral", "note": "Office visit only, no direct observation", "doc": "doc1" },
+      { "year": 2025, "label": "Preschool note", "note": "Language delay; screenings missing", "doc": "doc2" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "untested", "score": 0.0 },
+      { "domain": "restricted_repetitive", "level": "untested", "score": 0.0 }
+    ],
+    "differential": [
+      { "label": "Hearing/language cause", "strength": "untested", "citations": ["c3"] }
+    ],
+    "expert_note": "Insufficient evidence to characterise the presentation. Key items are missing (direct-interaction consult, hearing/vision, developmental history) — an information request or eConsult may be more appropriate than an assessment slot."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "FP referral, 2025", "snippet": "no direct developmental observation was completed" },
+    { "id": "c2", "doc": "doc2", "page": 1, "label": "Preschool note, 2025", "snippet": "Some delay in expressive language noted" },
+    { "id": "c3", "doc": "doc2", "page": 1, "label": "Preschool note, 2025", "snippet": "No hearing or vision screening on file" }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "mila-v",
+  "pseudonym": "Mila V.",
+  "age": 4,
+  "health_authority": "Fraser Health",
+  "referrer_role": "Speech-language pathologist",
+  "signal": "autism_likely",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Speech-language assessment",
+      "type": "SLP assessment",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Speech-language assessment. Minimally verbal with no functional spoken language. Limited joint attention and rare use of gestures. Does not consistently respond to name."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Child Development Centre report",
+      "type": "CDC report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Child Development Centre report. Repetitive motor mannerisms including hand-flapping. Restricted interests with intense focus on wheels. Strong sensory-seeking behaviour."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Preschool note",
+      "type": "School record",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Preschool note. Engages in parallel play only and rarely initiates interaction. Significant distress at transitions between activities."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Minimally verbal with no functional spoken language.", "citations": ["c1"] },
+      { "n": 2, "kind": "finding", "text": "Limited joint attention, rare gestures, inconsistent response to name.", "citations": ["c2", "c3"] },
+      { "n": 3, "kind": "finding", "text": "Repetitive motor mannerisms (hand-flapping).", "citations": ["c4"] },
+      { "n": 4, "kind": "finding", "text": "Restricted interests and strong sensory-seeking behaviour.", "citations": ["c5", "c6"] },
+      { "n": 5, "kind": "finding", "text": "Parallel play only; significant distress at transitions.", "citations": ["c7", "c8"] }
+    ],
+    "timeline": [
+      { "year": 2024, "label": "SLP assessment", "note": "Minimally verbal, limited joint attention", "doc": "doc1" },
+      { "year": 2025, "label": "CDC report", "note": "Repetitive mannerisms, restricted interests", "doc": "doc2" },
+      { "year": 2025, "label": "Preschool note", "note": "Parallel play, transition distress", "doc": "doc3" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "high", "score": 0.9 },
+      { "domain": "restricted_repetitive", "level": "high", "score": 0.9 }
+    ],
+    "differential": [],
+    "expert_note": "Pervasive social-communication impairment with clear restricted and repetitive behaviour across sources strongly supports an autism spectrum question. Packet appears complete; prioritize given young age and support needs."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "SLP assessment, 2024", "snippet": "Minimally verbal with no functional spoken language" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "SLP assessment, 2024", "snippet": "Limited joint attention and rare use of gestures" },
+    { "id": "c3", "doc": "doc1", "page": 1, "label": "SLP assessment, 2024", "snippet": "Does not consistently respond to name" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "CDC report, 2025", "snippet": "Repetitive motor mannerisms including hand-flapping" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "CDC report, 2025", "snippet": "Restricted interests with intense focus on wheels" },
+    { "id": "c6", "doc": "doc2", "page": 1, "label": "CDC report, 2025", "snippet": "Strong sensory-seeking behaviour" },
+    { "id": "c7", "doc": "doc3", "page": 1, "label": "Preschool note, 2025", "snippet": "Engages in parallel play only and rarely initiates interaction" },
+    { "id": "c8", "doc": "doc3", "page": 1, "label": "Preschool note, 2025", "snippet": "Significant distress at transitions" }
+  ]
+}

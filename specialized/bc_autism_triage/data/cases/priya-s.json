@@ -1,0 +1,64 @@
+{
+  "id": "priya-s",
+  "pseudonym": "Priya S.",
+  "age": 3,
+  "health_authority": "Vancouver Coastal",
+  "referrer_role": "General practitioner",
+  "signal": "needs_info",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Family physician note",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Family physician note. Parents concerned about speech delay and limited response when called. Query autism versus hearing difficulty. No audiology or hearing screen has been completed. Referral requested."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Public health nurse note",
+      "type": "Public health nurse note",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Public health nurse note. Uses only a few single words for age. Responds inconsistently to sound and name. Social smiling present; enjoys peek-a-boo with caregiver. No direct developmental observation in a structured setting yet."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Speech delay with limited response when called.", "citations": ["c1"] },
+      { "n": 2, "kind": "finding", "text": "Responds inconsistently to sound and name.", "citations": ["c4"] },
+      { "n": 3, "kind": "gap", "text": "No audiology / hearing screen completed — hearing not yet ruled out.", "citations": ["c2"] },
+      { "n": 4, "kind": "gap", "text": "No structured developmental observation on file yet.", "citations": ["c6"] },
+      { "n": 5, "kind": "finding", "text": "Some social engagement present (social smiling, interactive play).", "citations": ["c5"] }
+    ],
+    "timeline": [
+      { "year": 2025, "label": "GP note", "note": "Speech delay, query autism vs hearing", "doc": "doc1" },
+      { "year": 2025, "label": "PHN note", "note": "Inconsistent sound response, some engagement", "doc": "doc2" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "mixed", "score": 0.5 },
+      { "domain": "restricted_repetitive", "level": "low", "score": 0.15 }
+    ],
+    "differential": [
+      { "label": "Hearing impairment", "strength": "untested", "citations": ["c2", "c4"] }
+    ],
+    "expert_note": "Hearing should be ruled out before an autism-specific pathway; the record lacks audiology and structured observation. Suggest a hearing screen and developmental observation before booking an assessment slot."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "GP note, 2025", "snippet": "Parents concerned about speech delay and limited response when called" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "GP note, 2025", "snippet": "No audiology or hearing screen has been completed" },
+    { "id": "c3", "doc": "doc1", "page": 1, "label": "GP note, 2025", "snippet": "Query autism versus hearing difficulty" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "PHN note, 2025", "snippet": "Responds inconsistently to sound and name" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "PHN note, 2025", "snippet": "Social smiling present" },
+    { "id": "c6", "doc": "doc2", "page": 1, "label": "PHN note, 2025", "snippet": "No direct developmental observation in a structured setting yet" }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "theo-m",
+  "pseudonym": "Theo M.",
+  "age": 7,
+  "health_authority": "Provincial (Sunny Hill)",
+  "referrer_role": "Pediatrician",
+  "signal": "autism_likely",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Pediatrician letter",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Pediatric consultation. Prominent restricted and repetitive behaviours including rigid routines and repetitive questioning. Difficulty with reciprocal social interaction. Consistent across settings."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Occupational therapy assessment",
+      "type": "OT assessment",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Occupational therapy assessment. Significant sensory processing difficulties. Repetitive motor patterns observed. Strong need for predictability."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Grade 2 report",
+      "type": "School record",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Grade 2 report. Theo has narrow, intense interests and follows rigid routines. Limited peer play and difficulty with changes to the schedule."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Prominent restricted/repetitive behaviours and rigid routines.", "citations": ["c1", "c6"] },
+      { "n": 2, "kind": "finding", "text": "Difficulty with reciprocal social interaction.", "citations": ["c2"] },
+      { "n": 3, "kind": "finding", "text": "Concerns consistent across settings.", "citations": ["c3"] },
+      { "n": 4, "kind": "finding", "text": "Significant sensory processing difficulties; repetitive motor patterns.", "citations": ["c4", "c5"] },
+      { "n": 5, "kind": "finding", "text": "Narrow, intense interests; limited peer play; distress at schedule changes.", "citations": ["c6", "c7"] }
+    ],
+    "timeline": [
+      { "year": 2024, "label": "OT assessment", "note": "Sensory processing, repetitive motor", "doc": "doc2" },
+      { "year": 2024, "label": "Grade 2 report", "note": "Rigid routines, narrow interests", "doc": "doc3" },
+      { "year": 2025, "label": "Pediatrician letter", "note": "Prominent RRB, cross-setting", "doc": "doc1" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "high", "score": 0.8 },
+      { "domain": "restricted_repetitive", "level": "high", "score": 0.95 }
+    ],
+    "differential": [],
+    "expert_note": "Restricted and repetitive behaviours are especially prominent, with corroborating social-communication and sensory findings across settings. Evidence supports an autism spectrum question; packet appears complete."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "Pediatrician letter, 2025", "snippet": "Prominent restricted and repetitive behaviours including rigid routines" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "Pediatrician letter, 2025", "snippet": "Difficulty with reciprocal social interaction" },
+    { "id": "c3", "doc": "doc1", "page": 1, "label": "Pediatrician letter, 2025", "snippet": "Consistent across settings" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "OT assessment, 2024", "snippet": "Significant sensory processing difficulties" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "OT assessment, 2024", "snippet": "Repetitive motor patterns observed" },
+    { "id": "c6", "doc": "doc3", "page": 1, "label": "Grade 2 report, 2024", "snippet": "narrow, intense interests and follows rigid routines" },
+    { "id": "c7", "doc": "doc3", "page": 1, "label": "Grade 2 report, 2024", "snippet": "Limited peer play and difficulty with changes to the schedule" }
+  ]
+}

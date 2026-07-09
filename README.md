@@ -14,10 +14,13 @@ always-on rules live in [`.github/copilot-instructions.md`](./.github/copilot-in
 ## Repository layout
 
 ```
-agents/                     # self-contained specialized agents (one folder each)
-  bcaan_autism_referral/    # AGENT #1 — BC Autism Assessment Network referral + eConsult
-    agent.py                #   deterministic pipeline (offline demo + evals)
-    runtime.py              #   MAF/Foundry runtime (MCP tools) + offline fallback
+agents/                     # reusable catalog agents (generic, tenant-portable)
+specialized/                # bespoke, customer-specific builds (kept out of the catalog)
+  bcaan_autism_referral/    # BCAAN referral + eConsult (deterministic pipeline + evals)
+  bc_autism_triage/         # BCAAN Triage Copilot — cited triage brief + HITL (web app)
+    agent.py                #   de-id + assemble brief + faithfulness gate + HITL
+    data/                   #   20 synthetic cases + seed decisions / Q&A / roster
+    app/                    #   React (Vite) + FastAPI, single container, Azure Container Apps
 skills/                     # shared MCP servers reused by every agent
   common/  fhir_access/  terminology/  grounding/  deid_consent/
   approval_hitl/  provider_directory/
@@ -51,23 +54,38 @@ python -m skills.fhir_access.server
 python -m skills.terminology.server
 
 # run the BCAAN referral agent locally against simulated data:
-python -m agents.bcaan_autism_referral.agent --scenario missing_community_letter
+python -m specialized.bcaan_autism_referral.agent --scenario missing_community_letter
 
 # or via the runtime entry point (MAF/Foundry when configured, offline fallback otherwise):
-python -m agents.bcaan_autism_referral.runtime "scenario happy_path"
+python -m specialized.bcaan_autism_referral.runtime "scenario happy_path"
+
+# run the BCAAN Triage Copilot pipeline (no Azure):
+python -m specialized.bc_autism_triage.agent --case river-m
 
 # run the Teams adapter (Bot Framework Emulator -> http://localhost:3978/api/messages):
 pip install -e ".[teams]"
 python -m delivery.teams.bot
 ```
 
-## Agent #1 — BCAAN Autism Referral
+## BCAAN Autism Referral (specialized)
 
 BC autism/neurodevelopmental referrals are a poster child for referral waste: 5 health-authority
 specific fax forms, BCAAN-vs-CDBC routing confusion, strict completeness rules causing
 decline/"need-more-info" rework, and 12–48 month waitlists. The agent validates completeness,
 routes to the correct program + form, structures to **CA:eReC (FHIR R4)**, offers an **eConsult**
-alternative, and keeps a human in the loop. See [`agents/bcaan_autism_referral/`](./agents/bcaan_autism_referral/).
+alternative, and keeps a human in the loop. See [`specialized/bcaan_autism_referral/`](./specialized/bcaan_autism_referral/).
+
+## BCAAN Triage Copilot (specialized demo — deployed)
+
+Turns a de-identified, OCR'd longitudinal chart into a **cited triage brief** (developmental
+timeline, DSM-5 domain map, differential) so a triage clinician can decide the pathway faster.
+**The assistant surfaces and cites evidence; a clinician decides; it never diagnoses.** A React +
+FastAPI web app on **Azure Container Apps**, with operational data (decisions, AI Q&A) in
+**Cosmos DB for NoSQL** (Canada Central, keyless, private endpoint). All data is synthetic — see
+[`specialized/bc_autism_triage/DATA_SYNTHESIS.md`](./specialized/bc_autism_triage/DATA_SYNTHESIS.md).
+
+- **Live demo:** https://ca-bcaan-triage.kindground-f0bb7cf8.canadacentral.azurecontainerapps.io
+- **Details / deploy walkthrough:** [`specialized/bc_autism_triage/`](./specialized/bc_autism_triage/)
 
 ## Status
 

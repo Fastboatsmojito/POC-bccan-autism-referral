@@ -1,0 +1,78 @@
+{
+  "id": "leah-w",
+  "pseudonym": "Leah W.",
+  "age": 6,
+  "health_authority": "Fraser Health",
+  "referrer_role": "General practitioner",
+  "signal": "consider_differential",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Speech-language assessment",
+      "type": "SLP assessment",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Speech-language assessment. Findings consistent with an expressive language disorder. Comprehension is relatively spared. Uses gestures and eye contact to compensate for word-finding difficulty. Seeks social interaction with peers."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Family physician note",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Family physician note. Query autism versus developmental language disorder. Parents note frustration when not understood. Referral for clarification."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Kindergarten note",
+      "type": "School record",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Kindergarten note. Leah plays cooperatively with peers and shares toys. Struggles to make herself understood, leading to occasional frustration."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Expressive language disorder with relatively spared comprehension.", "citations": ["c1", "c2"] },
+      { "n": 2, "kind": "finding", "text": "Uses gestures and eye contact to compensate for word-finding.", "citations": ["c3"] },
+      { "n": 3, "kind": "finding", "text": "Seeks social interaction; plays cooperatively and shares.", "citations": ["c4", "c6"] },
+      { "n": 4, "kind": "finding", "text": "Frustration when not understood.", "citations": ["c7"] },
+      { "n": 5, "kind": "finding", "text": "Autism versus developmental language disorder query.", "citations": ["c5"] }
+    ],
+    "timeline": [
+      { "year": 2024, "label": "SLP assessment", "note": "Expressive language disorder", "doc": "doc1" },
+      { "year": 2024, "label": "Kindergarten note", "note": "Cooperative play, understood with difficulty", "doc": "doc3" },
+      { "year": 2025, "label": "GP note", "note": "Autism vs language disorder query", "doc": "doc2" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "mixed", "score": 0.45 },
+      { "domain": "restricted_repetitive", "level": "low", "score": 0.1 }
+    ],
+    "differential": [
+      { "label": "Developmental language disorder", "strength": "strong", "citations": ["c1", "c3"] }
+    ],
+    "expert_note": "Social reciprocity and use of gestures/eye contact appear preserved; presentation is more consistent with a language disorder. A speech-language-focused pathway may be appropriate; clarify autism-specific features."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "SLP assessment, 2024", "snippet": "consistent with an expressive language disorder" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "SLP assessment, 2024", "snippet": "Comprehension is relatively spared" },
+    { "id": "c3", "doc": "doc1", "page": 1, "label": "SLP assessment, 2024", "snippet": "Uses gestures and eye contact to compensate" },
+    { "id": "c4", "doc": "doc1", "page": 1, "label": "SLP assessment, 2024", "snippet": "Seeks social interaction with peers" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "GP note, 2025", "snippet": "Query autism versus developmental language disorder" },
+    { "id": "c6", "doc": "doc3", "page": 1, "label": "Kindergarten note, 2024", "snippet": "plays cooperatively with peers and shares toys" },
+    { "id": "c7", "doc": "doc3", "page": 1, "label": "Kindergarten note, 2024", "snippet": "Struggles to make herself understood" }
+  ]
+}

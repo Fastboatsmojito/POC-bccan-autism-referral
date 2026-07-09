@@ -1,0 +1,79 @@
+{
+  "id": "ben-h",
+  "pseudonym": "Ben H.",
+  "age": 11,
+  "health_authority": "Fraser Health",
+  "referrer_role": "School psychologist",
+  "signal": "consider_differential",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Psychoeducational report",
+      "type": "Psychoeducational report",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 2,
+          "text": "Psychoeducational assessment. Specific learning disability in reading identified. Significant inattention noted across tasks. Cognitive profile otherwise average."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Teacher report",
+      "type": "School record",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Teacher report. Ben is impulsive and frequently off-task. Avoids reading activities. Sociable and well-liked, with age-appropriate friendships."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Pediatric note",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Pediatric note. Parent requests autism screening. Social skills appear broadly intact on interview. No clear restricted or repetitive behaviours reported."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Specific learning disability in reading with otherwise average cognition.", "citations": ["c1", "c3"] },
+      { "n": 2, "kind": "finding", "text": "Significant inattention; impulsive and off-task.", "citations": ["c2", "c4"] },
+      { "n": 3, "kind": "finding", "text": "Sociable, well-liked, with age-appropriate friendships.", "citations": ["c5", "c7"] },
+      { "n": 4, "kind": "gap", "text": "No clear restricted or repetitive behaviours reported.", "citations": ["c8"] },
+      { "n": 5, "kind": "finding", "text": "Autism screening requested by parent.", "citations": ["c6"] }
+    ],
+    "timeline": [
+      { "year": 2024, "label": "Psychoeducational report", "note": "Reading disability, inattention", "doc": "doc1" },
+      { "year": 2024, "label": "Teacher report", "note": "Impulsive, sociable", "doc": "doc2" },
+      { "year": 2025, "label": "Pediatric note", "note": "Parent-requested screening", "doc": "doc3" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "low", "score": 0.2 },
+      { "domain": "restricted_repetitive", "level": "low", "score": 0.1 }
+    ],
+    "differential": [
+      { "label": "ADHD with specific learning disability", "strength": "strong", "citations": ["c2", "c1"] }
+    ],
+    "expert_note": "Attention and learning difficulties are well documented; social reciprocity appears intact and restricted/repetitive evidence is absent. Autism-specific features are not currently supported; an ADHD / learning-disability pathway may fit better. The clinician decides."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 2, "label": "Psychoeducational report, 2024", "snippet": "Specific learning disability in reading identified" },
+    { "id": "c2", "doc": "doc1", "page": 2, "label": "Psychoeducational report, 2024", "snippet": "Significant inattention noted across tasks" },
+    { "id": "c3", "doc": "doc1", "page": 2, "label": "Psychoeducational report, 2024", "snippet": "Cognitive profile otherwise average" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "Teacher report, 2024", "snippet": "impulsive and frequently off-task" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "Teacher report, 2024", "snippet": "Sociable and well-liked, with age-appropriate friendships" },
+    { "id": "c6", "doc": "doc3", "page": 1, "label": "Pediatric note, 2025", "snippet": "Parent requests autism screening" },
+    { "id": "c7", "doc": "doc3", "page": 1, "label": "Pediatric note, 2025", "snippet": "Social skills appear broadly intact on interview" },
+    { "id": "c8", "doc": "doc3", "page": 1, "label": "Pediatric note, 2025", "snippet": "No clear restricted or repetitive behaviours reported" }
+  ]
+}

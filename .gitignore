@@ -11,6 +11,9 @@ venv/
 .ruff_cache/
 .pytest_cache/
 
+# Node / frontend build
+node_modules/
+
 # Env / secrets (never commit secrets; we use managed identity in Azure)
 .env
 .env.*

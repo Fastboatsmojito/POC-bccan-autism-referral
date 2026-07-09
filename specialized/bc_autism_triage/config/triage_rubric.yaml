@@ -1,0 +1,38 @@
+# SIMULATED BCAAN triage rubric (stand-in for the customer's gold-standard rubric).
+# Replaced at POC by the triage team's inter-rater-reliability-tested rubric.
+# The agent uses this only to ORGANISE and SURFACE evidence — never to decide a pathway.
+
+version: sim-0.1
+
+# High-level triage signals surfaced to the clinician (not decisions).
+signals:
+  - id: autism_likely
+    label: Autism-likely
+    description: Multi-domain evidence aligns with an autism spectrum question.
+  - id: consider_differential
+    label: Consider differential
+    description: Evidence overlaps non-autism explanations (anxiety, ID, LD); expert review may help.
+  - id: needs_info
+    label: Needs more info
+    description: Key developmental/medical history missing; packet incomplete.
+
+# "Five things to know right away" — the categories the brief always tries to fill.
+priority_points:
+  - prior_autism_mention        # e.g. raised earlier and not pursued
+  - dominant_pattern            # strongest presenting pattern across the record
+  - missing_evidence            # gaps (e.g. no cognitive testing)
+  - developmental_milestones    # language / motor / cognition trajectory
+  - school_and_sensory          # school observations, sensory profile
+
+# Differential heuristics (SIMULATED distilled expertise). Each is a consideration the
+# brief may raise WITH its supporting evidence — never a conclusion.
+differential_heuristics:
+  - id: anxiety_vs_autism
+    consider: Social Anxiety
+    when: Social avoidance with preserved social interest / reciprocity; onset tied to stressors.
+  - id: id_vs_autism
+    consider: Intellectual disability
+    when: Global delays across domains; consider formal cognitive testing before assessment.
+  - id: ld_vs_autism
+    consider: Specific learning disorder
+    when: Academic difficulty concentrated in specific domains with intact social communication.

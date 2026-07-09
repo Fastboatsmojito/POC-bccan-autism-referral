@@ -1,0 +1,10 @@
+{
+  "clinicians": [
+    { "id": "okafor", "name": "Dr. A. Okafor", "role": "Triage pediatrician" },
+    { "id": "chen", "name": "Dr. M. Chen", "role": "Developmental pediatrician" },
+    { "id": "whitecloud", "name": "J. Whitecloud, RN", "role": "Triage nurse" },
+    { "id": "patel", "name": "Dr. S. Patel", "role": "Child psychologist" },
+    { "id": "nguyen", "name": "L. Nguyen, SLP", "role": "Speech-language pathologist" },
+    { "id": "thompson", "name": "Dr. R. Thompson", "role": "Triage lead" }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "sofia-g",
+  "pseudonym": "Sofia G.",
+  "age": 3,
+  "health_authority": "Provincial (Sunny Hill)",
+  "referrer_role": "Pediatrician",
+  "signal": "autism_likely",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Pediatric developmental assessment",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Pediatric developmental assessment. Reduced social reciprocity and absent pointing to share interest. Repetitive behaviours including spinning and hand-flapping. Marked insistence on sameness at home."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Child Development Centre report",
+      "type": "CDC report",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Child Development Centre report. Expressive language delay at age 2. Atypical sensory responses to sound and texture. Limited response to name."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Speech-language note",
+      "type": "SLP assessment",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Speech-language note. Functional communication limited for age. Echolalia observed during the session. Uses few gestures."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Reduced social reciprocity and absent pointing to share interest.", "citations": ["c1"] },
+      { "n": 2, "kind": "finding", "text": "Repetitive behaviours (spinning, hand-flapping) and insistence on sameness.", "citations": ["c2", "c3"] },
+      { "n": 3, "kind": "finding", "text": "Early expressive language delay; limited response to name.", "citations": ["c4", "c6"] },
+      { "n": 4, "kind": "finding", "text": "Atypical sensory responses to sound and texture.", "citations": ["c5"] },
+      { "n": 5, "kind": "finding", "text": "Limited functional communication with echolalia.", "citations": ["c7", "c8"] }
+    ],
+    "timeline": [
+      { "year": 2024, "label": "CDC report", "note": "Language delay, sensory differences", "doc": "doc2" },
+      { "year": 2025, "label": "Pediatric assessment", "note": "Social reciprocity, repetitive behaviours", "doc": "doc1" },
+      { "year": 2025, "label": "SLP note", "note": "Limited communication, echolalia", "doc": "doc3" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "high", "score": 0.9 },
+      { "domain": "restricted_repetitive", "level": "high", "score": 0.9 }
+    ],
+    "differential": [],
+    "expert_note": "Comprehensive, concordant evidence across pediatric, developmental, and speech-language sources supports an autism spectrum question. Packet appears complete and assessment-ready."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "Pediatric assessment, 2025", "snippet": "Reduced social reciprocity and absent pointing to share interest" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "Pediatric assessment, 2025", "snippet": "Repetitive behaviours including spinning and hand-flapping" },
+    { "id": "c3", "doc": "doc1", "page": 1, "label": "Pediatric assessment, 2025", "snippet": "Marked insistence on sameness at home" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "CDC report, 2024", "snippet": "Expressive language delay at age 2" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "CDC report, 2024", "snippet": "Atypical sensory responses to sound and texture" },
+    { "id": "c6", "doc": "doc2", "page": 1, "label": "CDC report, 2024", "snippet": "Limited response to name" },
+    { "id": "c7", "doc": "doc3", "page": 1, "label": "SLP note, 2025", "snippet": "Functional communication limited for age" },
+    { "id": "c8", "doc": "doc3", "page": 1, "label": "SLP note, 2025", "snippet": "Echolalia observed during the session" }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "hana-k",
+  "pseudonym": "Hana K.",
+  "age": 15,
+  "health_authority": "Fraser Health",
+  "referrer_role": "Nurse practitioner",
+  "signal": "consider_differential",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Counselling note",
+      "type": "Counselling note",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Counselling note. Reports significant social anxiety and exhaustion after social situations. Describes copying peers' behaviour to fit in. Low mood linked to feeling different."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Nurse practitioner note",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Nurse practitioner note. Long-standing difficulty with reciprocal friendships. Intense, focused interests since childhood. Sensory sensitivities to clothing textures and noise. Query autism versus anxiety disorder."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Self and parent report",
+      "type": "Parent questionnaire",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Self and parent report. Scripts and rehearses conversations in advance. Finds unstructured social time at school very difficult. Prefers routine and predictability."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Long-standing difficulty with reciprocal friendships.", "citations": ["c3"] },
+      { "n": 2, "kind": "finding", "text": "Intense, focused interests since childhood.", "citations": ["c4"] },
+      { "n": 3, "kind": "finding", "text": "Sensory sensitivities to textures and noise.", "citations": ["c5"] },
+      { "n": 4, "kind": "finding", "text": "Camouflaging: copies peers and scripts conversations in advance.", "citations": ["c2", "c7"] },
+      { "n": 5, "kind": "finding", "text": "Social anxiety and exhaustion after socializing; unstructured time hardest.", "citations": ["c1", "c8"] }
+    ],
+    "timeline": [
+      { "year": 2024, "label": "Counselling note", "note": "Social anxiety, camouflaging", "doc": "doc1" },
+      { "year": 2025, "label": "NP note", "note": "Childhood-onset social difficulty, interests, sensory", "doc": "doc2" },
+      { "year": 2025, "label": "Self/parent report", "note": "Scripting, routine preference", "doc": "doc3" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "mixed", "score": 0.6 },
+      { "domain": "restricted_repetitive", "level": "mixed", "score": 0.55 }
+    ],
+    "differential": [
+      { "label": "Anxiety disorder", "strength": "moderate", "citations": ["c1", "c6"] }
+    ],
+    "expert_note": "Presentation includes camouflaging and co-occurring anxiety, common in older adolescents and often under-recognized in girls. Childhood-onset social difficulty, focused interests, and sensory features are present; anxiety may be co-occurring rather than an alternative. Assessment is appropriate."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "Counselling note, 2024", "snippet": "significant social anxiety and exhaustion after social situations" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "Counselling note, 2024", "snippet": "copying peers' behaviour to fit in" },
+    { "id": "c3", "doc": "doc2", "page": 1, "label": "NP note, 2025", "snippet": "Long-standing difficulty with reciprocal friendships" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "NP note, 2025", "snippet": "Intense, focused interests since childhood" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "NP note, 2025", "snippet": "Sensory sensitivities to clothing textures and noise" },
+    { "id": "c6", "doc": "doc2", "page": 1, "label": "NP note, 2025", "snippet": "Query autism versus anxiety disorder" },
+    { "id": "c7", "doc": "doc3", "page": 1, "label": "Self/parent report, 2025", "snippet": "Scripts and rehearses conversations in advance" },
+    { "id": "c8", "doc": "doc3", "page": 1, "label": "Self/parent report, 2025", "snippet": "Finds unstructured social time at school very difficult" }
+  ]
+}

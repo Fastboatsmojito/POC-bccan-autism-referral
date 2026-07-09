@@ -1,0 +1,62 @@
+{
+  "id": "noa-p",
+  "pseudonym": "Noa P.",
+  "age": 2,
+  "health_authority": "Island Health",
+  "referrer_role": "Public health nurse",
+  "signal": "autism_likely",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Public health 18-month check",
+      "type": "Public health nurse note",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "18-month public health developmental check. Reduced response to name and few gestures such as pointing to share interest. Limited shared eye contact during interaction. Repetitive lining up of toys observed. Parent contact on file at 250-555-0143. Recommend developmental referral."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Parent questionnaire summary",
+      "type": "Parent questionnaire",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Parent-completed developmental questionnaire at 24 months. No spoken words yet. Marked distress with changes to routine and daily transitions. Repetitive hand movements when excited. Prefers to play alone."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Reduced response to name and few communicative gestures at 18 months.", "citations": ["c1"] },
+      { "n": 2, "kind": "finding", "text": "Limited shared eye contact during interaction.", "citations": ["c2"] },
+      { "n": 3, "kind": "finding", "text": "Repetitive play and repetitive hand movements.", "citations": ["c3", "c6"] },
+      { "n": 4, "kind": "finding", "text": "No spoken words by 24 months.", "citations": ["c4"] },
+      { "n": 5, "kind": "finding", "text": "Distress with changes to routine and transitions.", "citations": ["c5"] }
+    ],
+    "timeline": [
+      { "year": 2024, "label": "PHN 18-month check", "note": "Name response and gesture concerns", "doc": "doc1" },
+      { "year": 2025, "label": "Parent questionnaire", "note": "No words at 24 months, routine distress", "doc": "doc2" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "high", "score": 0.85 },
+      { "domain": "restricted_repetitive", "level": "high", "score": 0.8 }
+    ],
+    "differential": [],
+    "expert_note": "Early social-communication and repetitive-behaviour signs across two timepoints support an autism spectrum question. Young age warrants timely developmental assessment."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 1, "label": "PHN 18-month check, 2024", "snippet": "Reduced response to name and few gestures such as pointing" },
+    { "id": "c2", "doc": "doc1", "page": 1, "label": "PHN 18-month check, 2024", "snippet": "Limited shared eye contact during interaction" },
+    { "id": "c3", "doc": "doc1", "page": 1, "label": "PHN 18-month check, 2024", "snippet": "Repetitive lining up of toys observed" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "Parent questionnaire, 2025", "snippet": "No spoken words yet" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "Parent questionnaire, 2025", "snippet": "Marked distress with changes to routine" },
+    { "id": "c6", "doc": "doc2", "page": 1, "label": "Parent questionnaire, 2025", "snippet": "Repetitive hand movements when excited" }
+  ]
+}

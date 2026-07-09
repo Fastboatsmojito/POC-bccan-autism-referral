@@ -1,0 +1,78 @@
+{
+  "id": "marcus-d",
+  "pseudonym": "Marcus D.",
+  "age": 8,
+  "health_authority": "Interior Health",
+  "referrer_role": "School psychologist",
+  "signal": "consider_differential",
+  "consent_on_record": true,
+  "documents": [
+    {
+      "id": "doc1",
+      "title": "Psychoeducational assessment",
+      "type": "Psychoeducational report",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 2,
+          "text": "Psychoeducational assessment. Cognitive abilities in the average range. Significant difficulty sustaining attention and high distractibility. Social communication was broadly appropriate one-to-one, with some difficulty reading peer cues."
+        }
+      ]
+    },
+    {
+      "id": "doc2",
+      "title": "Teacher report",
+      "type": "School record",
+      "year": 2024,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Teacher report. Marcus is often fidgety and interrupts during group work. Difficulty waiting his turn. Gets along with a few classmates but misreads social situations at times."
+        }
+      ]
+    },
+    {
+      "id": "doc3",
+      "title": "Pediatric note",
+      "type": "Consult report",
+      "year": 2025,
+      "pages": [
+        {
+          "page": 1,
+          "text": "Pediatric note. Presentation raises query of autism versus ADHD. Restricted interests not clearly reported. Recommend structured assessment to clarify."
+        }
+      ]
+    }
+  ],
+  "brief": {
+    "key_points": [
+      { "n": 1, "kind": "finding", "text": "Marked inattention and distractibility; cognition in the average range.", "citations": ["c2", "c1"] },
+      { "n": 2, "kind": "finding", "text": "Fidgety, interrupts, difficulty waiting turn (hyperactive/impulsive features).", "citations": ["c4"] },
+      { "n": 3, "kind": "finding", "text": "Some difficulty reading peer cues and social situations.", "citations": ["c3", "c5"] },
+      { "n": 4, "kind": "finding", "text": "Autism versus ADHD query raised on pediatric review.", "citations": ["c6"] },
+      { "n": 5, "kind": "gap", "text": "Restricted / repetitive behaviours not clearly documented.", "citations": ["c7"] }
+    ],
+    "timeline": [
+      { "year": 2024, "label": "Psychoeducational report", "note": "Average cognition, strong inattention", "doc": "doc1" },
+      { "year": 2024, "label": "Teacher report", "note": "Hyperactive/impulsive features", "doc": "doc2" },
+      { "year": 2025, "label": "Pediatric note", "note": "Autism vs ADHD query", "doc": "doc3" }
+    ],
+    "dsm5": [
+      { "domain": "social_communication", "level": "mixed", "score": 0.5 },
+      { "domain": "restricted_repetitive", "level": "low", "score": 0.2 }
+    ],
+    "differential": [
+      { "label": "ADHD", "strength": "strong", "citations": ["c2", "c4"] }
+    ],
+    "expert_note": "Attention and impulsivity features are prominent and may account for the social difficulties; restricted/repetitive evidence is thin. Consider an ADHD-informed assessment and clarify autism-specific features."
+  },
+  "citations": [
+    { "id": "c1", "doc": "doc1", "page": 2, "label": "Psychoeducational report, 2024", "snippet": "Cognitive abilities in the average range" },
+    { "id": "c2", "doc": "doc1", "page": 2, "label": "Psychoeducational report, 2024", "snippet": "Significant difficulty sustaining attention and high distractibility" },
+    { "id": "c3", "doc": "doc1", "page": 2, "label": "Psychoeducational report, 2024", "snippet": "some difficulty reading peer cues" },
+    { "id": "c4", "doc": "doc2", "page": 1, "label": "Teacher report, 2024", "snippet": "often fidgety and interrupts during group work" },
+    { "id": "c5", "doc": "doc2", "page": 1, "label": "Teacher report, 2024", "snippet": "misreads social situations at times" },
+    { "id": "c6", "doc": "doc3", "page": 1, "label": "Pediatric note, 2025", "snippet": "query of autism versus ADHD" },
+    { "id": "c7", "doc": "doc3", "page": 1, "label": "Pediatric note, 2025", "snippet": "Restricted interests not clearly reported" }
+  ]
+}
